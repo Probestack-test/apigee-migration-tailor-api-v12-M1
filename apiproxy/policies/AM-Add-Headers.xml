@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="AM-Add-Headers">
+    <DisplayName>AM-Add-Headers</DisplayName>
+    <Set>
+        <Headers>
+            <Header name="X-API-Version">v12</Header>
+            <Header name="X-Powered-By">Apigee-X</Header>
+            <Header name="X-Request-ID">{messageid}</Header>
+            <Header name="X-Response-Time">{system.timestamp}</Header>
+            <Header name="Cache-Control">no-store</Header>
+        </Headers>
+    </Set>
+    <AssignTo createNew="false" type="response"/>
+</AssignMessage>

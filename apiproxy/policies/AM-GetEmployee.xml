@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="AM-GetEmployee">
+    <DisplayName>AM-GetEmployee</DisplayName>
+    <Set>
+        <StatusCode>200</StatusCode>
+        <ReasonPhrase>OK</ReasonPhrase>
+        <Headers>
+            <Header name="Content-Type">application/json</Header>
+        </Headers>
+        <Payload contentType="application/json">{
+  "empId": "E001",
+  "name": "Alice Johnson",
+  "email": "alice.johnson@example.com",
+  "phone": "+1-555-0101",
+  "role": "Senior Engineer",
+  "status": "active",
+  "hireDate": "2021-03-15",
+  "department": {
+    "deptId": "D10",
+    "name": "Engineering",
+    "costCenter": "CC-1001",
+    "location": "San Francisco HQ",
+    "manager": {
+      "empId": "E000",
+      "name": "John Director",
+      "email": "john.director@example.com",
+      "phone": "+1-555-0001"
+    }
+  },
+  "address": {
+    "street": "123 Tech Park",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip": "94105",
+    "country": "US",
+    "coordinates": {
+      "lat": 37.7749,
+      "lng": -122.4194
+    }
+  },
+  "skills": ["Java", "Apigee", "GCP", "Python"],
+  "certifications": [
+    {
+      "certId": "C01",
+      "name": "Apigee Certified API Engineer",
+      "issuedBy": "Google",
+      "issuedDate": "2022-06-01",
+      "expiryDate": "2025-06-01"
+    }
+  ],
+  "projects": [
+    {
+      "projectId": "P01",
+      "name": "API Migration",
+      "status": "active",
+      "role": "Tech Lead",
+      "startDate": "2023-01-01"
+    },
+    {
+      "projectId": "P02",
+      "name": "Gateway Upgrade",
+      "status": "completed",
+      "role": "Developer",
+      "startDate": "2022-06-01",
+      "endDate": "2022-12-31"
+    }
+  ],
+  "audit": {
+    "createdAt": "2021-03-15T09:00:00Z",
+    "updatedAt": "2024-01-10T14:30:00Z",
+    "updatedBy": "admin"
+  }
+}</Payload>
+    </Set>
+    <AssignTo createNew="false" type="response"/>
+</AssignMessage>

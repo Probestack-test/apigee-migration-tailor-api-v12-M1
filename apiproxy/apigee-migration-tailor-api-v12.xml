@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="6" name="apigee-migration-tailor-api-v12">
+    <Basepaths>/apigee-migration-tailor-api-v12</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1782753667140</CreatedAt>
+    <CreatedBy>prakat@financialdataexchange.org</CreatedBy>
+    <Description>Employee API - OAuth, conditional flows, ExtractVariables, complex JSON mock</Description>
+    <DisplayName>Apigee Migration Tailor API v12</DisplayName>
+    <LastModifiedAt>1783610413809</LastModifiedAt>
+    <LastModifiedBy>prakat@financialdataexchange.org</LastModifiedBy>
+    <ManifestVersion>SHA-512:cd3a89018dc39bde3ff8492bb02e530bad77df1eb1872b45695300469514b6aad6c57d6217cc58abefdfb83e7632506dfa555b0f328f94d0bbef1fe64b02be9b:ap-northeast-1</ManifestVersion>
+    <Policies>
+        <Policy>AM-Add-Headers</Policy>
+        <Policy>AM-CreateEmployee</Policy>
+        <Policy>AM-GetEmployee</Policy>
+        <Policy>AM-GetEmployees</Policy>
+        <Policy>AM-NotFound</Policy>
+        <Policy>EV-ExtractQueryParams</Policy>
+        <Policy>EV-ExtractRequestBody</Policy>
+        <Policy>OAuthV2-VerifyAccessToken</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources/>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>

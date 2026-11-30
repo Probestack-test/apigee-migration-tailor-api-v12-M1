@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ExtractVariables name="EV-ExtractQueryParams">
+    <DisplayName>EV-ExtractQueryParams</DisplayName>
+    <Header name="Authorization">
+        <Pattern ignoreCase="true">Bearer {access_token}</Pattern>
+    </Header>
+    <QueryParam name="department">
+        <Pattern ignoreCase="true">{filter.department}</Pattern>
+    </QueryParam>
+    <QueryParam name="status">
+        <Pattern ignoreCase="true">{filter.status}</Pattern>
+    </QueryParam>
+    <QueryParam name="page">
+        <Pattern ignoreCase="true">{filter.page}</Pattern>
+    </QueryParam>
+    <QueryParam name="pageSize">
+        <Pattern ignoreCase="true">{filter.pageSize}</Pattern>
+    </QueryParam>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</ExtractVariables>

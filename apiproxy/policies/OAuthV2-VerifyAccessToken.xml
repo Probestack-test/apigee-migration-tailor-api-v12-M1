@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OAuthV2 name="OAuthV2-VerifyAccessToken">
+    <DisplayName>OAuthV2-VerifyAccessToken</DisplayName>
+    <Operation>VerifyAccessToken</Operation>
+    <GenerateResponse enabled="true"/>
+</OAuthV2>
