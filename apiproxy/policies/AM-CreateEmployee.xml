@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="AM-CreateEmployee">
+    <DisplayName>AM-CreateEmployee</DisplayName>
+    <Set>
+        <StatusCode>201</StatusCode>
+        <ReasonPhrase>Created</ReasonPhrase>
+        <Headers>
+            <Header name="Content-Type">application/json</Header>
+            <Header name="Location">/apigee-migration-tailor-api-v12/employees/E999</Header>
+        </Headers>
+        <Payload contentType="application/json">{
+  "empId": "E999",
+  "status": "created",
+  "message": "Employee record successfully created",
+  "echo": {
+    "name": "{req.employee.name}",
+    "email": "{req.employee.email}",
+    "role": "{req.employee.role}",
+    "department": {
+      "name": "{req.employee.department.name}",
+      "costCenter": "{req.employee.department.costCenter}"
+    },
+    "address": {
+      "street": "{req.employee.address.street}",
+      "city": "{req.employee.address.city}",
+      "country": "{req.employee.address.country}"
+    }
+  },
+  "audit": {
+    "createdAt": "{system.timestamp}",
+    "requestId": "{messageid}"
+  }
+}</Payload>
+    </Set>
+    <AssignTo createNew="false" type="response"/>
+</AssignMessage>
