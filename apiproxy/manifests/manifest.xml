@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="AM-Add-Headers" version="SHA-512:c845e24d2d668c59f2e2d927f682afb102c350a1df837ff160b955f0555c483b53ad2cb227c5878950453e21c544c241499c2d485cf1ce6f14883efc95c77243"/>
+        <VersionInfo resourceName="AM-CreateEmployee" version="SHA-512:fadd20ade75a0b25d2f4caef8879b60c84031d37ac7ed96eb74dc72faf11348208e6496922d4bbd7c9a12d3bc9768922242ba2c3057b34204308606bf5d47fad"/>
+        <VersionInfo resourceName="AM-GetEmployee" version="SHA-512:efff3a98903321a9528a38da2fc81a09ccf8c6afd0a0e45f933eb2893474faa23ff5cc57dcc2fed554bb07e52c3c2154546779e7c19022f1f1884e1415ff88cf"/>
+        <VersionInfo resourceName="AM-GetEmployees" version="SHA-512:ab5319a61459b20dab41a700e6977696d9b6ccc30346f84224ca6e59425e78a6670b69a504369fe172421f47658a8979bf51001f1007bb717a85c0f487c834c4"/>
+        <VersionInfo resourceName="AM-NotFound" version="SHA-512:e9b34fe2c4bb627d6443771b0d26321fc78e6914bb75562103f721b58391a12f4d1f0bb2e75d138efdad5c8540c54985fc9f344636e8fa0b7971c2a92eb64d05"/>
+        <VersionInfo resourceName="EV-ExtractQueryParams" version="SHA-512:70cc689ac3e9519506edcaaf9e2a8d2f694a62ac16edf5665f4841f379660c6ade39bd75aede385021000da6279d0f5399b27eef3bab88897f4081bdb81a2373"/>
+        <VersionInfo resourceName="EV-ExtractRequestBody" version="SHA-512:29f78ce29b6ad4fa1b3c28dfc2705b3017f6b5dca805f118cd5d850f869e85bf453e914a307671d910bfd1a33e2de5103b64d309d74e5e6828814fb914f245d1"/>
+        <VersionInfo resourceName="OAuthV2-VerifyAccessToken" version="SHA-512:fd2b1f59f49fc39a7d5628957352a2d8bedbada67b28022b3e5617e8d56f7c92feb37a92337290cd1f2ec9395e58bbb549d456dab9dd4147a7e4385279c82082"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:411bcf36037fd6392afd3aec9610536da4347bb87295c65bf120843449aab358a83d09a8206132ffbf78e26eadb6ad21285bc81b30497fcb6323cdaae39c5339"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:87ee7477e1a0509f022d9a94a642fe169a16d958d16e1ca2f40982dea377883333a5ffb1eae15275b025a33321778171ce79dc975cfa68bc448db1a95b7517cf"/>
+    </TargetEndpoints>
+</Manifest>

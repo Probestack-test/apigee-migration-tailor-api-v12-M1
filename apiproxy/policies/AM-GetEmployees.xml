@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="AM-GetEmployees">
+    <DisplayName>AM-GetEmployees</DisplayName>
+    <Set>
+        <StatusCode>200</StatusCode>
+        <ReasonPhrase>OK</ReasonPhrase>
+        <Headers>
+            <Header name="Content-Type">application/json</Header>
+        </Headers>
+        <Payload contentType="application/json">{
+  "meta": {
+    "page": 1,
+    "pageSize": 10,
+    "totalRecords": 3,
+    "filters": {
+      "department": "{filter.department}",
+      "status": "{filter.status}"
+    }
+  },
+  "employees": [
+    {
+      "empId": "E001",
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "role": "Senior Engineer",
+      "status": "active",
+      "department": {
+        "deptId": "D10",
+        "name": "Engineering",
+        "costCenter": "CC-1001",
+        "manager": {
+          "empId": "E000",
+          "name": "John Director",
+          "email": "john.director@example.com"
+        }
+      },
+      "address": {
+        "street": "123 Tech Park",
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "94105",
+        "country": "US"
+      },
+      "skills": ["Java", "Apigee", "GCP"],
+      "projects": [
+        { "projectId": "P01", "name": "API Migration", "status": "active" },
+        { "projectId": "P02", "name": "Gateway Upgrade", "status": "completed" }
+      ]
+    },
+    {
+      "empId": "E002",
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "role": "Marketing Lead",
+      "status": "active",
+      "department": {
+        "deptId": "D20",
+        "name": "Marketing",
+        "costCenter": "CC-2001",
+        "manager": {
+          "empId": "E010",
+          "name": "Sara Manager",
+          "email": "sara.manager@example.com"
+        }
+      },
+      "address": {
+        "street": "456 Market St",
+        "city": "New York",
+        "state": "NY",
+        "zip": "10001",
+        "country": "US"
+      },
+      "skills": ["SEO", "Analytics"],
+      "projects": [
+        { "projectId": "P03", "name": "Brand Refresh", "status": "active" }
+      ]
+    },
+    {
+      "empId": "E003",
+      "name": "Carol White",
+      "email": "carol.white@example.com",
+      "role": "Finance Analyst",
+      "status": "inactive",
+      "department": {
+        "deptId": "D30",
+        "name": "Finance",
+        "costCenter": "CC-3001",
+        "manager": {
+          "empId": "E020",
+          "name": "Mike CFO",
+          "email": "mike.cfo@example.com"
+        }
+      },
+      "address": {
+        "street": "789 Wall St",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60601",
+        "country": "US"
+      },
+      "skills": ["Excel", "SAP", "Forecasting"],
+      "projects": []
+    }
+  ]
+}</Payload>
+    </Set>
+    <AssignTo createNew="false" type="response"/>
+</AssignMessage>

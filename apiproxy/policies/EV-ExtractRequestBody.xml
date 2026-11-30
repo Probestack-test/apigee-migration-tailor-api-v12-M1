@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ExtractVariables name="EV-ExtractRequestBody">
+    <DisplayName>EV-ExtractRequestBody</DisplayName>
+    <JSONPayload>
+        <Header name="Authorization">
+            <Pattern ignoreCase="true">Bearer {access_token}</Pattern>
+        </Header>
+        <Variable name="req.employee.name" type="string">
+            <JSONPath>$.name</JSONPath>
+        </Variable>
+        <Variable name="req.employee.email" type="string">
+            <JSONPath>$.email</JSONPath>
+        </Variable>
+        <Variable name="req.employee.department.name" type="string">
+            <JSONPath>$.department.name</JSONPath>
+        </Variable>
+        <Variable name="req.employee.department.costCenter" type="string">
+            <JSONPath>$.department.costCenter</JSONPath>
+        </Variable>
+        <Variable name="req.employee.address.street" type="string">
+            <JSONPath>$.address.street</JSONPath>
+        </Variable>
+        <Variable name="req.employee.address.city" type="string">
+            <JSONPath>$.address.city</JSONPath>
+        </Variable>
+        <Variable name="req.employee.address.country" type="string">
+            <JSONPath>$.address.country</JSONPath>
+        </Variable>
+        <Variable name="req.employee.role" type="string">
+            <JSONPath>$.role</JSONPath>
+        </Variable>
+    </JSONPayload>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</ExtractVariables>
